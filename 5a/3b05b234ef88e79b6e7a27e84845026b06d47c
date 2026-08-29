@@ -1,0 +1,14 @@
+entries/feature-flags.json
+  h_bc8f9459b9e6bf 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.0",
+  "base_commit_sha": "5a3b05b234ef88e79b6e7a27e84845026b06d47c",
+  "prompts": {},
+  "humans": {
+    "h_bc8f9459b9e6bf": {
+      "author": "Maciej Kucharek <maciej@slateteams.com>"
+    }
+  }
+}
